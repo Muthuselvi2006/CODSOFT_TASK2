@@ -1,0 +1,43 @@
+
+EXPLORATORY DATA ANALYSIS REPORT
+Restaurant Sales Data
+
+1. DATASET OVERVIEW
+Total Records: 244
+Total Columns: 7
+
+2. DESCRIPTIVE STATISTICS
+       total_bill         tip        size
+count  244.000000  244.000000  244.000000
+mean    19.785943    2.998279    2.569672
+std      8.902412    1.383638    0.951100
+min      3.070000    1.000000    1.000000
+25%     13.347500    2.000000    2.000000
+50%     17.795000    2.900000    2.000000
+75%     24.127500    3.562500    3.000000
+max     50.810000   10.000000    6.000000
+
+3. MISSING VALUES
+total_bill    0
+tip           0
+sex           0
+smoker        0
+day           0
+time          0
+size          0
+
+4. BUSINESS FINDINGS
+Average Bill: 19.79
+Average Tip: 3.00
+Total Sales: 4827.77
+
+Highest Sales Day:
+Sat
+
+5. CONCLUSION
+The dataset was analyzed using Python and Pandas.
+Descriptive statistics, trends, relationships and
+outliers were examined. Visualizations were created
+to understand restaurant sales patterns.
+
+EDA TASK 2 COMPLETED
